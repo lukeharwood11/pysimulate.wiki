@@ -1,4 +1,6 @@
-# Features
+# `example.py` Overview
+This module contains all default implementations of abstract classes. If this file is ran, it contains a main method which will run a default simulation with a `DefaultSimulation`, `GameControlDriver` and a `Car`.
+
 ## `DefaultSimulation`
 In the `example.py` module there exists a `DefaultSimulation` class which is able to run a simulation with minimal features/text/buttons.
 It is simply capable of adding a compatible vehicle with a driver to move around the track. 
@@ -17,6 +19,3 @@ In the `example.py` module there exists a `Car` class which contains a barebones
 
 ## `GameControlDriver`
 In the `example.py` module there exists a `GameControlDriver` class which allows the user to control the vehicle using the arrow keys on the keyboard.
-
-## `example.py` Overview
-This module contains all default implementations of abstract classes. If this file is ran, it contains a main method which will run a default simulation with a `DefaultSimulation`, `GameControlDriver` and a `Car`.
