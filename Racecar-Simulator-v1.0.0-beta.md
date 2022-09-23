@@ -70,7 +70,7 @@ An example `main()` method is provided in the module and steps are outlined in c
 ```
 Other features for the genetic algorithm, such as headless mode for processing is not supported at this time.
 
-# 'qlearn.py'
+# `qlearn.py`
 
 The `qlearn` module holds all relevant classes for the Q-Learning Agent. This includes
 - `Experience` - a data class responsible for encapsulating an event and its relevant properties
